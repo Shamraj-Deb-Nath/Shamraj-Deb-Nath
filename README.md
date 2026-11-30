@@ -1,124 +1,72 @@
- <p align="center">
-  <img src="dark.svg" alt="Shamraj Deb Nath Profile Banner" width="100%">
-</p>
+<div align="center">
 
-<h1 align="center">Hi, I'm Shamraj Deb Nath 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shamraj%20Deb%20Nath&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20%7C%20Machine%20Learning&descAlignY=58&descSize=18" width="100%"/>
 
-<p align="center">
-  Computer Science and Engineering Student | Technical Project Builder
-  <br>
-  Premier University · Chattogram, Bangladesh
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9FD9&center=true&vCenter=true&width=520&lines=CSE+Student+at+Premier+University;Learning+Data+Engineering;Building+ML+%26+Big+Data+Projects)](https://github.com/Shamraj-Deb-Nath)
 
-<p align="center">
-  <a href="https://github.com/Shamraj-Deb-Nath">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375/">LinkedIn</a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamraj-deb-nath-b46920375)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamrajdebpuc1180@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shamraj-Deb-Nath)
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Computer Science and Engineering student interested in technology, software development, and practical problem-solving.
+- 🎓 B.Sc. in **Computer Science & Engineering**, Premier University, Chattogram
+- 🛠️ Focused on **Data Engineering**: building data pipelines with Python and SQL
+- 🧬 Worked on **ML-based DNA sequence classification** during my research internship
+- 🐘 Explored **Big Data analytics** with Hadoop on real-world medical claims data
+- 📚 Currently working on my **thesis**
 
-I enjoy learning new technologies and building projects in different areas of Computer Science.
-
-- 🎓 Studying Computer Science and Engineering at Premier University.
-- 🤖 Interested in Machine Learning and Artificial Intelligence.
-- 💻 Exploring Web and Android Application Development.
-- 📊 Learning Big Data, Hadoop, and Data Engineering.
-- ☁️ Exploring Cloud Computing and Software Engineering.
-- ⚙️ Interested in Automation and AI-powered tools.
+---
 
 ## 🚀 Featured Projects
 
-Here are some projects from different areas of my technical journey.
-
-### 🤖 Machine Learning & Artificial Intelligence
-
-**[DNA Sequence Classification](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)**
-
-Machine Learning-based DNA sequence classification using k-mer features.
-
-Technologies: Python, Naive Bayes, Logistic Regression, Random Forest, Bioinformatics.
-
-### 📊 Big Data & Data Engineering
-
-**[Medical Claims Analytics Hadoop](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)**
-
-A Java and Hadoop-based project focused on medical claims analytics.
-
-Technologies: Java, Hadoop, Big Data.
-
-### 🌐 Web Development
-
-**[Exam Routine](https://github.com/Shamraj-Deb-Nath/Exam-Routine)**
-
-A web project related to exam routine management.
-
-Technologies: HTML.
-
-**[Shamraj Website Mini](https://github.com/Shamraj-Deb-Nath/Shamraj-Websitemini)**
-
-A personal web development project.
-
-Technologies: HTML.
-
-### 📱 Android Development
-
-**[Android App](https://github.com/Shamraj-Deb-Nath/Android-App)**
-
-An Android application development project.
-
-### ☁️ Cloud & Microservices
-
-**[Microservices Demo](https://github.com/Shamraj-Deb-Nath/microservices-demo)**
-
-A cloud-first sample application demonstrating microservices architecture.
-
-Technologies: Go, Kubernetes, Istio, gRPC.
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**data-engineering-journey**](https://github.com/Shamraj-Deb-Nath/data-engineering-journey) | My learning journey and hands-on projects in Data Engineering | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| [**DNA-Sequence-Classification**](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification) | Machine learning based classification of DNA sequences | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
+| [**medical-claims-analytics-hadoop**](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop) | Big Data analytics on medical claims data using Hadoop | ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black) |
 
 ---
 
-## 🛠️ Technical Skills
+## 🧰 Tech Stack
 
-**Programming Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-Python · Java · C · C++ · JavaScript · Kotlin
+### 📖 Currently Learning
 
-**AI & Data Technologies**
-
-Machine Learning · Deep Learning · NLP · Bioinformatics · Big Data
-
-**Development**
-
-HTML · Flutter · Android Development · Web Development
-
-**Tools & Platforms**
-
-Git · GitHub · Hadoop · n8n · Cloud Technologies
-
-## 📂 More Projects
-
-I also work on academic assignments, practice applications, and experimental projects.
-
-Explore all my repositories:
-
-**[View All GitHub Repositories →](https://github.com/Shamraj-Deb-Nath?tab=repositories)**
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/Shamraj-Deb-Nath">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL%20Pipelines-2C5364?style=for-the-badge)
 
 ---
 
-<p align="center">
-  <i>"Learning, Building, and Improving — One Project at a Time."</i>
-</p>
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shamraj-Deb-Nath&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+I'm open to learning opportunities, internships and collaboration on data projects.
+
+- 📧 **Email:** [shamrajdebpuc1180@gmail.com](mailto:shamrajdebpuc1180@gmail.com)
+- 💼 **LinkedIn:** [shamraj-deb-nath](https://www.linkedin.com/in/shamraj-deb-nath-b46920375)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
