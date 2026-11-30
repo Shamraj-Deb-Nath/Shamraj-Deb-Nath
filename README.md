@@ -1,10 +1,18 @@
-# Shamraj Deb Nath
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Shamraj%20Deb%20Nath&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%"/>
 
-**Computer Science & Engineering Student | Data Engineering | Machine Learning**
+<div align="center">
 
-Final-year CSE student at Premier University, Chattogram. I build data-driven projects with Python and am developing skills in data pipelines and analytics. Interested in data engineering and applied machine learning.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=2C9FD9&center=true&vCenter=true&width=560&lines=CSE+Student+%7C+Premier+University;Data+Engineering+%7C+Machine+Learning;Building+data-driven+projects+with+Python)](https://github.com/Shamraj-Deb-Nath)
 
 [LinkedIn](https://www.linkedin.com/in/shamraj-deb-nath-b46920375) · [Email](mailto:shamrajdebpuc1180@gmail.com)
+
+</div>
+
+---
+
+## About
+
+Final-year CSE student at Premier University, Chattogram. I build data-driven projects with Python and am developing skills in data pipelines and analytics. Interested in data engineering and applied machine learning.
 
 ---
 
@@ -41,3 +49,5 @@ Premier University, Chattogram
 
 - Email: [shamrajdebpuc1180@gmail.com](mailto:shamrajdebpuc1180@gmail.com)
 - LinkedIn: [shamraj-deb-nath](https://www.linkedin.com/in/shamraj-deb-nath-b46920375)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=80&section=footer" width="100%"/>
