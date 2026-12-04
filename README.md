@@ -1,116 +1,112 @@
-# Hi, I'm Shamraj Deb Nath 👋
+# SHAMRAJ DEB NATH
 
-### Computer Science & Engineering Graduate
-**Aspiring Data Engineer | Machine Learning Enthusiast**
+**Computer Science & Engineering Graduate | Aspiring Data Engineer**
 
-📍 Chattogram, Bangladesh  
-🎓 BSc in Computer Science & Engineering — Premier University  
-📊 CGPA: 3.33 / 4.00
+Chattogram, Bangladesh
 
----
-
-## About Me
-
-I'm a Computer Science and Engineering graduate interested in Data Engineering, Machine Learning, and Data Analytics.
-
-I enjoy working with data, exploring practical technologies, and building projects that solve real-world problems.
-
-- 🎓 CSE Graduate from Premier University, Chattogram.
-- 💻 Interested in data pipelines, data processing, and machine learning.
-- 🧠 Research experience in DNA sequence classification.
-- 🌱 Currently strengthening my skills in Python, SQL, and Data Engineering.
-- 🎯 Working toward becoming a Data Engineer.
+[LinkedIn](https://www.linkedin.com/in/shamraj-deb-nath-b46920375) · [GitHub](https://github.com/Shamraj-Deb-Nath) · [Email](mailto:shamrajdebpuc1180@gmail.com)
 
 ---
 
-## Technical Skills
+## PROFESSIONAL SUMMARY
 
-**Programming & Query Languages**
-- Python
-- SQL
-- C
+Computer Science and Engineering graduate from Premier University, Chattogram, with an academic background in software development, machine learning, and data analytics.
 
-**Data & Analytics**
-- Pandas
-- NumPy
-- Data Cleaning
-- Exploratory Data Analysis
+Interested in building reliable data workflows, developing data-driven solutions, and applying analytical techniques to practical problems. Currently focusing on strengthening expertise in Python, SQL, data processing, and Data Engineering.
 
-**Machine Learning**
-- Scikit-learn
-- TensorFlow
-- Keras
-- Classification Models
-
-**Tools & Technologies**
-- Git & GitHub
-- Jupyter Notebook
-- Google Colab
-- Linux
-- Hadoop
-- Apache Pig
+**Education:** BSc in Computer Science & Engineering  
+**University:** Premier University, Chattogram  
+**CGPA:** 3.33 / 4.00  
+**Graduation:** 2026
 
 ---
 
-## Featured Projects
+## AREAS OF INTEREST
 
-### 1. DNA Sequence Classification
+- Data Engineering
+- Data Analytics
+- Machine Learning
+- ETL & Data Pipeline Development
+- Big Data Technologies
+
+---
+
+## TECHNICAL SKILLS
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL, C |
+| Data Analysis | Pandas, NumPy, Data Cleaning, EDA |
+| Machine Learning | Scikit-learn, TensorFlow, Keras |
+| Data Technologies | Hadoop, Apache Pig |
+| Development Tools | Git, GitHub, Jupyter Notebook, Google Colab |
+| Operating Systems | Linux, Windows |
+
+---
+
+## SELECTED PROJECTS
+
+### 01. DNA Sequence Classification
 
 Machine learning-based classification of DNA sequences across seven gene families.
 
-- Dataset: 6,121 DNA sequences
-- Models: Naive Bayes, Logistic Regression, Random Forest
-- Best reported accuracy: 86.78%
+- Dataset containing 6,121 DNA sequences.
+- Evaluated Naive Bayes, Logistic Regression, and Random Forest.
+- Achieved a best reported accuracy of 86.78%.
 
-🔗 [View Repository](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)
+**Repository:** [DNA Sequence Classification](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)
 
-### 2. Medical Claims Analytics with Hadoop
+### 02. Medical Claims Analytics — Hadoop
 
 A data analytics project focused on exploring medical claims data through multiple analytical tasks.
 
-🔗 [View Repository](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)
+**Repository:** [Medical Claims Analytics Hadoop](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)
 
-### 3. Data Engineering Journey
+### 03. Data Engineering Journey
 
-A hands-on learning repository documenting my progress in Data Engineering fundamentals, including Python, Linux, Git, and data formats.
+A practical learning repository documenting progress in Data Engineering fundamentals, including Python, Linux, Git, and structured data formats.
 
-🔗 [View Repository](https://github.com/Shamraj-Deb-Nath/data-engineering-journey)
-
----
-
-## Research & Experience
-
-**Research Intern — Authentic Four**
-
-- Worked on DNA sequence classification.
-- Analyzed 6,121 sequences across seven gene families.
-- Experimented with multiple machine learning algorithms.
-- Achieved a best model accuracy of 86.78%.
-
-**ML R&D Intern — StamaSoft**
-
-- Worked on machine learning research and development.
-- Worked with InceptionV3 for image classification.
-- Achieved 99.1% accuracy in the reported project experiment.
+**Repository:** [Data Engineering Journey](https://github.com/Shamraj-Deb-Nath/data-engineering-journey)
 
 ---
 
-## Currently Learning
+## EXPERIENCE & RESEARCH
 
-- Data Engineering Fundamentals
-- SQL & Database Management
+### ML R&D Intern — StamaSoft
+*March 2026 – Present*
+
+- Contributed to machine learning research and development activities.
+- Worked with the InceptionV3 architecture for image classification.
+- Achieved 99.1% accuracy in a project experiment.
+
+### Research Intern — Authentic Four
+*Remote Research Internship | September – November 2026*
+
+- Worked on DNA sequence classification across seven gene families.
+- Analyzed a dataset of 6,121 DNA sequences.
+- Evaluated multiple machine learning models.
+- Achieved a best reported accuracy of 86.78%.
+
+---
+
+## CURRENT LEARNING FOCUS
+
+- Python for Data Engineering
+- Advanced SQL and Database Management
 - ETL Pipeline Development
 - Data Warehousing
-- Apache Hadoop & Big Data Technologies
+- Big Data Processing
 
 ---
 
-## Connect With Me
+## CONTACT
 
-[LinkedIn](https://www.linkedin.com/in/shamraj-deb-nath-b46920375) · [GitHub](https://github.com/Shamraj-Deb-Nath)
+**Shamraj Deb Nath**
 
-📧 **Email:** shamrajdebpuc1180@gmail.com
+- LinkedIn: [linkedin.com/in/shamraj-deb-nath-b46920375](https://www.linkedin.com/in/shamraj-deb-nath-b46920375)
+- GitHub: [github.com/Shamraj-Deb-Nath](https://github.com/Shamraj-Deb-Nath)
+- Email: [shamrajdebpuc1180@gmail.com](mailto:shamrajdebpuc1180@gmail.com)
 
 ---
 
-*Always learning, building, and growing in the world of data and technology.*
+*Building practical skills in data, engineering, and intelligent systems.*
