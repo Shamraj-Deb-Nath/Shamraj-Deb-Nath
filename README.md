@@ -1,227 +1,153 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:090014,35:240046,70:5A189A,100:C77DFF&text=Shamraj%20Deb%20Nath&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ENGINEERING%20%20%7C%20%20MACHINE%20LEARNING&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+# SHAMRAJ DEB NATH
 
-<br/>
+**DATA ENGINEERING · MACHINE LEARNING · ANALYTICS**
 
-### Data • Engineering • Intelligence
+Computer Science & Engineering Graduate
 
-**Computer Science & Engineering Graduate**
+Chattogram, Bangladesh
 
-Building practical solutions through data, code, and research.
+\<br/>
 
-<br/>
+[LinkedIn](https://www.linkedin.com/in/shamraj-deb-nath-b46920375)   /   [GitHub](https://github.com/Shamraj-Deb-Nath)   /   [Email](mailto\:shamrajdebpuc1180@gmail.com)
 
-<a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375"><img src="https://img.shields.io/badge/LinkedIn-Connect-7B2CBF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:shamrajdebpuc1180@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-9D4EDD?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Shamraj-Deb-Nath?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-5A189A?style=for-the-badge&logo=github&logoColor=white"/></a>
+\<br/>
 
-<br/><br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&pause=2000&color=9B5DE5&center=true&vCenter=true&width=600&lines=Transforming+Data+Into+Meaningful+Insights;Building+Practical+Data+Solutions;Exploring+Data+Engineering+%26+Big+Data](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=400\&size=14\&pause=2000\&color=9B5DE5\&center=true\&vCenter=true\&width=600\&lines=Transforming+Data+Into+Meaningful+Insights;Building+Practical+Data+Solutions;Exploring+Data+Engineering+%26+Big+Data)" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1800&color=C77DFF&center=true&vCenter=true&width=600&lines=Aspiring+Data+Engineer;Python+%7C+SQL+%7C+Data+Processing;Machine+Learning+Research;Building+End-to-End+Data+Projects" />
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+### ABOUT
 
-**01 — ABOUT**
+I am a Computer Science and Engineering graduate from **Premier University**, interested in building reliable data systems and developing practical data-driven solutions.
 
-</div>
+My background combines machine learning research, data analytics, and software development. I have worked on DNA sequence classification research and am currently strengthening my skills in Python, SQL, and data engineering.
 
-I'm a Computer Science and Engineering graduate from **Premier University, Chattogram**, with a strong interest in Data Engineering and data-driven technologies.
+\<table>
+\<tr>
+\<td width="33%">
 
-I enjoy working with data, exploring machine learning approaches, and developing practical solutions to real-world problems.
+**EDUCATION**
 
-My research experience includes DNA sequence classification, while my current learning focus is on Python, SQL, data processing, and building reliable data pipelines.
+BSc in CSE
 
-<details>
-<summary><b>Academic Background & Career Focus</b></summary>
+Premier University
 
-| Category | Details |
-|:--|:--|
-| Degree | BSc in Computer Science & Engineering |
-| Institution | Premier University, Chattogram |
-| CGPA | 3.33 / 4.00 |
-| Primary Interest | Data Engineering |
-| Research Background | Machine Learning |
-| Career Goal | Data Engineering Internship / Junior Role |
+CGPA 3.33 / 4.00
 
-</details>
+\</td>
+\<td width="33%">
 
----
+**PRIMARY INTEREST**
 
-<div align="center">
+Data Engineering
 
-**02 — TECHNICAL ARSENAL**
+ETL · SQL · Big Data
 
-*Tools and technologies I work with and explore*
+\</td>
+\<td width="33%">
 
-</div>
+**RESEARCH**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Machine Learning
 
-**PROGRAMMING**
+DNA Classification
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
-
-Python
-
-**DATABASES**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark"/>
-
-SQL · MySQL · PostgreSQL
-
-</td>
-<td width="50%" valign="top">
-
-**MACHINE LEARNING**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,jupyter&theme=dark"/>
-
-Scikit-learn · TensorFlow · Jupyter
-
-**DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
-
-Git · GitHub · VS Code · Linux
-
-</td>
-</tr>
-</table>
-
-**EXPLORING DATA ENGINEERING**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-5A189A?style=flat-square)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<div align="center">
+### TECHNICAL EXPERTISE
 
-**03 — FEATURED PROJECTS**
+| DOMAIN           | TECHNOLOGIES |
+| ---------------- | ------------ |
+| Programming      |              |
+| Database         | &#x20;       |
+| Data Processing  |              |
+| Machine Learning |              |
+| Big Data         |              |
+| Tools            | &#x20;       |
 
-*Selected work in machine learning, analytics, and data engineering*
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/RESEARCH-7B2CBF?style=flat-square"/>
-
-### DNA Sequence Classification
-
-Machine learning-based classification of DNA sequences across multiple gene families.
-
-**Key Results**
-
-- 6,121 sequences analyzed
-- 7 gene families
-- 86.78% best accuracy
-
-**Technologies**
-
-`Python` `Scikit-learn` `Jupyter`
-
-[Explore Repository →](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/BIG%20DATA-9D4EDD?style=flat-square"/>
-
-### Medical Claims Analytics
-
-Exploring large-scale medical claims data processing and analytics using the Hadoop ecosystem.
-
-**Project Focus**
-
-- Big data processing
-- Hadoop ecosystem
-- Data analysis workflows
-
-**Technologies**
-
-`Hadoop` `Big Data`
-
-[Explore Repository →](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/LEARNING-5A189A?style=flat-square"/>
-
-### Data Engineering Journey
-
-A hands-on repository documenting my progress in data engineering through practical exercises and implementations.
-
-**Project Focus**
-
-- Python programming
-- SQL fundamentals
-- Data processing
-
-**Technologies**
-
-`Python` `SQL`
-
-[Explore Repository →](https://github.com/Shamraj-Deb-Nath/data-engineering-journey)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/IN%20PROGRESS-BA68C8?style=flat-square"/>
-
-### Incremental ETL Pipeline
-
-Developing a data pipeline that supports incremental loading and data quality validation.
-
-**Planned Features**
-
-- Data ingestion
-- Incremental processing
-- Data transformation
-- Quality validation
-
-**Technologies**
-
-`Python` `SQL` `Pandas`
-
-</td>
-</tr>
-</table>
+*Currently exploring: Apache Airflow, Docker, ETL/ELT, and Data Warehousing.*
 
 ---
 
-<div align="center">
+### SELECTED PROJECTS
 
-**04 — RESEARCH & EXPERIENCE**
+\<details open>
+\<summary>\<b>01 — DNA Sequence Classification\</b> · Machine Learning Research\</summary>
 
-</div>
+\<br/>
 
-### Machine Learning Research & Development
+Machine learning-based classification of biological DNA sequences across multiple gene families.
 
-**StamaSoft · ML R&D Team**
+| Research Metric | Result |
+| --------------- | -----: |
+| DNA sequences   |  6,121 |
+| Gene families   |      7 |
+| Best accuracy   | 86.78% |
 
-- Worked on deep learning approaches for image classification.
-- Explored the InceptionV3 architecture.
+**Stack:** Python · Scikit-learn · Jupyter Notebook
+
+[View source code →](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)
+
+\</details>
+
+\<details open>
+\<summary>\<b>02 — Medical Claims Analytics\</b> · Big Data\</summary>
+
+\<br/>
+
+Exploring the Hadoop ecosystem for processing and analyzing medical claims datasets.
+
+**Focus:** Distributed data processing · Hadoop · Big Data Analytics
+
+[View source code →](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)
+
+\</details>
+
+\<details open>
+\<summary>\<b>03 — Data Engineering Journey\</b> · Learning Repository\</summary>
+
+\<br/>
+
+A practical repository documenting my progress in Python, SQL, data manipulation, and foundational data engineering concepts.
+
+**Focus:** Python · SQL · Data Processing
+
+[View repository →](https://github.com/Shamraj-Deb-Nath/data-engineering-journey)
+
+\</details>
+
+\<details>
+\<summary>\<b>04 — Incremental ETL Pipeline\</b> · In Development\</summary>
+
+\<br/>
+
+Developing an incremental data pipeline with ingestion, transformation, and data quality validation.
+
+**Planned stack:** Python · SQL · Pandas
+
+\</details>
+
+---
+
+### RESEARCH EXPERIENCE
+
+**Machine Learning Research & Development**
+*StamaSoft · ML R&D Team*
+
+- Worked with the InceptionV3 deep learning architecture.
+- Explored image classification approaches.
 - Achieved 99.1% accuracy in an image classification project.
 
-### DNA Sequence Classification Research
-
-**Authentic Four · Remote Research Internship**
+**DNA Sequence Classification Research**
+*Authentic Four · Remote*
 
 - Analyzed 6,121 DNA sequences across 7 gene families.
 - Evaluated Naive Bayes, Logistic Regression, and Random Forest.
@@ -229,75 +155,40 @@ Developing a data pipeline that supports incremental loading and data quality va
 
 ---
 
-<div align="center">
+### LEARNING IN PROGRESS
 
-**05 — CURRENT LEARNING DIRECTION**
+\<div align="center">
 
-*From programming fundamentals to production-oriented data workflows*
+**PYTHON → DATA PROCESSING → ETL → DATA WAREHOUSING → ORCHESTRATION**
 
-</div>
+\<br/>
 
-```text
-       PYTHON & SQL
-             │
-             ▼
-      DATA PROCESSING
-          PANDAS
-             │
-             ▼
-       ETL / ELT
-        PIPELINES
-             │
-             ▼
-     DATA WAREHOUSING
-             │
-             ▼
-   WORKFLOW ORCHESTRATION
-      APACHE AIRFLOW
-             │
-             ▼
-       DOCKER & BIG DATA
-             │
-             ▼
-    END-TO-END DATA SYSTEMS
-```
+\<img src="[https://img.shields.io/badge/Python-Foundation-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Foundation-3776AB?style=flat-square\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL-Learning-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-Learning-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/ETL-Exploring-9B5DE5?style=flat-square](https://img.shields.io/badge/ETL-Exploring-9B5DE5?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Airflow-Exploring-017CEE?style=flat-square&logo=apacheairflow&logoColor=white](https://img.shields.io/badge/Airflow-Exploring-017CEE?style=flat-square\&logo=apacheairflow\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Docker-Exploring-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Exploring-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/>
+
+\</div>
 
 ---
 
-<div align="center">
+### GITHUB ACTIVITY
 
-**06 — GITHUB OVERVIEW**
+\<div align="center">
 
-</div>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath&show_icons=true&hide_border=true&bg_color=00000000&title_color=9B5DE5&icon_color=9B5DE5&text_color=888888](https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=9B5DE5\&icon_color=9B5DE5\&text_color=888888)"/>
 
-<div align="center">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shamraj-Deb-Nath&layout=compact&hide_border=true&bg_color=00000000&title_color=9B5DE5&text_color=888888](https://github-readme-stats.vercel.app/api/top-langs/?username=Shamraj-Deb-Nath\&layout=compact\&hide_border=true\&bg_color=00000000\&title_color=9B5DE5\&text_color=888888)"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath&show_icons=true&hide_border=true&bg_color=10002B&title_color=C77DFF&icon_color=9D4EDD&text_color=E0AAFF&rank_icon=github"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shamraj-Deb-Nath&layout=compact&hide_border=true&bg_color=10002B&title_color=C77DFF&text_color=E0AAFF"/>
-
-<br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&hide_border=true&background=10002B&ring=C77DFF&fire=9D4EDD&currStreakLabel=C77DFF&sideLabels=E0AAFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9D8ABF"/>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-## LET'S CONNECT
+### LET'S BUILD SOMETHING MEANINGFUL.
 
-**Interested in Data Engineering, Big Data, and Machine Learning.**
+Open to connecting with data professionals, developers, and researchers.
 
-Open to meaningful collaborations and early-career opportunities.
+[**LINKEDIN**](https://www.linkedin.com/in/shamraj-deb-nath-b46920375)   ·   [**GITHUB**](https://github.com/Shamraj-Deb-Nath)   ·   [**EMAIL**](mailto\:shamrajdebpuc1180@gmail.com)
 
-<br/>
+\<sub>Designed with simplicity. Driven by curiosity.\</sub>
 
-<a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375">LinkedIn</a> &nbsp; · &nbsp;
-<a href="mailto:shamrajdebpuc1180@gmail.com">Email</a> &nbsp; · &nbsp;
-<a href="https://github.com/Shamraj-Deb-Nath">GitHub</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:090014,40:240046,75:5A189A,100:C77DFF" width="100%"/>
-
-</div>
+\</div>
