@@ -1,163 +1,206 @@
-# Shamraj Deb Nath
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080D1A,50:102A43,100:0077B6&text=SHAMRAJ%20DEB%20NATH&fontSize=43&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20ENGINEERING%20%7C%20MACHINE%20LEARNING%20%7C%20PYTHON&descSize=14&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shamraj%20Deb%20Nath&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20%7C%20Python%20%7C%20SQL%20%7C%20Machine%20Learning&descSize=17&descAlignY=60" width="100%" />
+### Turning Data Into Meaningful Solutions.
 
-<br/>
-
-**Computer Science Graduate | Aspiring Data Engineer | ML Research Intern**
-
-Building practical solutions through data processing, analytics, and machine learning.
+**CSE Graduate · Aspiring Data Engineer · Machine Learning Researcher**
 
 <br/>
 
-<a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:shamrajdebpuc1180@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/Shamraj-Deb-Nath?tab=repositories">
-  <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=2C9FD9&center=true&vCenter=true&width=650&lines=Exploring+Data+Engineering+and+Big+Data;Building+with+Python+and+SQL;Interested+in+ETL+and+Data+Pipelines;Applying+Machine+Learning+to+Real+Problems" />
+<a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:shamrajdebpuc1180@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=flat&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Shamraj-Deb-Nath"><img src="https://img.shields.io/badge/GITHUB-Portfolio-181717?style=flat&logo=github&logoColor=white"/></a>
 
 </div>
 
 ---
 
-## About Me
+## 01 / PROFILE
 
-I'm a Computer Science and Engineering graduate from **Premier University, Chattogram, Bangladesh**, with an interest in building a career in **Data Engineering**.
+I am a Computer Science and Engineering graduate from **Premier University, Chattogram**, interested in building reliable data systems and transforming raw data into useful insights.
 
-My interests include data processing, ETL workflows, database systems, big data technologies, and applied machine learning.
+My background combines machine learning research, data analytics, and software development. I enjoy exploring how data moves, gets processed, and becomes valuable through well-designed engineering workflows.
 
-I also have research experience in DNA sequence classification, where I worked with machine learning algorithms to analyze biological sequence data.
+Currently, I am strengthening my foundation in **Python, SQL, data processing, and ETL pipeline development**, with a long-term focus on Data Engineering.
 
-- **Career Focus:** Data Engineering
-- **Research Experience:** Machine Learning and DNA Sequence Classification
-- **Academic Background:** BSc in Computer Science & Engineering
-- **University:** Premier University, Chattogram
-- **Currently Exploring:** Python, SQL, Pandas, ETL, Docker, and Apache Airflow
+| | |
+|:--|:--|
+| **Education** | BSc in Computer Science & Engineering |
+| **University** | Premier University, Bangladesh |
+| **CGPA** | 3.33 / 4.00 |
+| **Career Direction** | Data Engineering |
+| **Research** | DNA Sequence Classification |
 
-## Technical Skills
+---
 
-**Programming & Data**
+## 02 / TECHNOLOGY
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+**PROGRAMMING & DATA**
 
-**Machine Learning & Analytics**
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres" />
+</p>
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+**MACHINE LEARNING & ANALYTICS**
 
-**Big Data & Engineering**
+<p>
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,jupyter" />
+</p>
 
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+**ENGINEERING & DEVELOPMENT**
 
-**Development Tools**
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" />
+</p>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**CURRENT FOCUS**
 
-## Professional Experience
+`Python` · `SQL` · `Pandas` · `ETL` · `Data Warehousing` · `Apache Airflow` · `Hadoop`
 
-### Machine Learning Research Intern
-**StamaSoft | ML Research & Development Team**
+---
 
-- Worked on machine learning research and development.
+## 03 / SELECTED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### DNA Sequence Classification
+
+Machine learning research focused on classifying biological DNA sequences across multiple gene families.
+
+**Highlights**
+- 6,121 DNA sequences
+- 7 gene families
+- 86.78% best classification accuracy
+
+`Python` `Scikit-learn` `Machine Learning`
+
+[EXPLORE PROJECT ↗](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)
+
+</td>
+<td width="50%" valign="top">
+
+### Medical Claims Analytics
+
+Big data analytics project exploring medical claims processing and analysis using the Hadoop ecosystem.
+
+**Focus**
+- Big data processing
+- Hadoop ecosystem
+- Data analytics
+
+`Hadoop` `Big Data`
+
+[EXPLORE PROJECT ↗](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Data Engineering Journey
+
+A hands-on repository documenting my progress in data engineering through practical coding exercises and projects.
+
+**Focus**
+- Python for data processing
+- SQL fundamentals
+- Data pipeline concepts
+
+`Python` `SQL`
+
+[EXPLORE PROJECT ↗](https://github.com/Shamraj-Deb-Nath/data-engineering-journey)
+
+</td>
+<td width="50%" valign="top">
+
+### Incremental ETL Pipeline
+
+An ongoing project to build a structured ETL workflow with incremental loading and data validation.
+
+**Planned Features**
+- Incremental data ingestion
+- Transformation workflows
+- Data quality checks
+
+`Python` `SQL` `Pandas`
+
+**IN DEVELOPMENT**
+
+</td>
+</tr>
+</table>
+
+---
+
+## 04 / RESEARCH EXPERIENCE
+
+**Machine Learning Research & Development**
+
+*StamaSoft · ML R&D Team*
+
 - Explored deep learning approaches for image classification.
 - Worked with the InceptionV3 architecture.
 - Achieved 99.1% accuracy in an image classification project.
 
-### Research Intern
-**Authentic Four | Remote**
+**DNA Sequence Classification Research**
 
-- Worked on DNA sequence classification research.
+*Authentic Four · Research Internship*
+
 - Analyzed 6,121 DNA sequences across 7 gene families.
-- Experimented with Naive Bayes, Logistic Regression, and Random Forest.
-- Achieved a best classification accuracy of 86.78%.
-
-## Featured Projects
-
-### 1. DNA Sequence Classification
-Machine learning-based classification of DNA sequences using multiple classification algorithms.
-
-**Technologies:** Python, Scikit-learn, Jupyter Notebook
-
-[View Repository](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)
-
-### 2. Medical Claims Analytics using Hadoop
-A big data analytics project exploring the Hadoop ecosystem for processing and analyzing medical claims data.
-
-**Technologies:** Hadoop, Big Data Analytics
-
-[View Repository](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)
-
-### 3. Data Engineering Journey
-A practical learning repository documenting Python programming, data manipulation, SQL, and foundational data engineering concepts.
-
-**Technologies:** Python, SQL
-
-[View Repository](https://github.com/Shamraj-Deb-Nath/data-engineering-journey)
-
-### 4. Incremental ETL Pipeline
-**Status: In Progress**
-
-Developing an ETL workflow with incremental data loading and data quality validation.
-
-**Planned Technologies:** Python, SQL, Pandas
+- Evaluated multiple machine learning classification approaches.
+- Achieved 86.78% best classification accuracy.
 
 ---
 
-## Currently Learning
+## 05 / CURRENT DIRECTION
 
-- Writing efficient SQL queries
-- Data manipulation with Pandas
-- ETL and ELT pipeline development
-- Relational database design
-- Data warehousing fundamentals
-- Docker and Apache Airflow
-- Big Data processing
+My current learning priorities are focused on building a strong Data Engineering foundation.
 
-## GitHub Statistics
+```text
+Python & SQL
+     ↓
+Data Manipulation with Pandas
+     ↓
+ETL / ELT Pipeline Development
+     ↓
+Data Warehousing
+     ↓
+Apache Airflow & Docker
+     ↓
+End-to-End Data Engineering Projects
+```
+
+---
+
+## 06 / GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shamraj-Deb-Nath&layout=compact&theme=transparent&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shamraj-Deb-Nath&layout=compact&hide_border=true&theme=transparent" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&theme=transparent&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&hide_border=true&theme=transparent" />
 
 </div>
 
 ---
 
-## Connect With Me
-
-I'm interested in connecting with developers, data professionals, and researchers.
-
-- **LinkedIn:** [Shamraj Deb Nath](https://www.linkedin.com/in/shamraj-deb-nath-b46920375)
-- **GitHub:** [Shamraj-Deb-Nath](https://github.com/Shamraj-Deb-Nath)
-- **Email:** shamrajdebpuc1180@gmail.com
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
+### LET'S CONNECT
 
-**Thanks for visiting my profile!**
+**Open to learning, collaboration, and opportunities in Data Engineering.**
+
+<a href="mailto:shamrajdebpuc1180@gmail.com">shamrajdebpuc1180@gmail.com</a>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:080D1A,50:102A43,100:0077B6&section=footer" width="100%"/>
 
 </div>
