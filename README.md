@@ -16,7 +16,6 @@ Interested in building reliable data workflows, developing data-driven solutions
 
 **Education:** BSc in Computer Science & Engineering  
 **University:** Premier University, Chattogram  
-**CGPA:** 3.33 / 4.00  
 **Graduation:** 2026
 
 ---
