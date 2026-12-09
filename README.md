@@ -133,19 +133,11 @@ class ShamrajDebNath:
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph"/>
+</p>
+
+<p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shamraj-Deb-Nath&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shamraj-Deb-Nath/Shamraj-Deb-Nath/output/github-contribution-grid-snake-dark.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Shamraj-Deb-Nath/Shamraj-Deb-Nath/output/github-contribution-grid-snake.svg"/>
-  </picture>
 </p>
 
 ---
