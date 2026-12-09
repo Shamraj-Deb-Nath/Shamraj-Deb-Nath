@@ -132,9 +132,7 @@ class ShamrajDebNath:
 
 ### 📊 GitHub activity
 
-<p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph"/>
-</p>
+
 
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
