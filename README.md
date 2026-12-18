@@ -3,7 +3,7 @@ Press Copy, then paste it into README.md on GitHub and commit.
 
 Copy all code
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:00C2A8&height=260&section=header&text=SHAMRAJ%20DEB%20NATH&fontSize=58&fontColor=ffffff&fontAlignY=42&desc=Data%20Engineer%20%E2%9C%A6%20AI%20Agent%20Builder&descSize=20&descAlignY=64&animation=twinkling&stroke=00C2A8&strokeWidth=1" width="100%" alt="Shamraj Deb Nath" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:0f3d38,100:00C2A8&height=230&section=header&text=SHAMRAJ%20DEB%20NATH&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%E2%80%A2%20AI%20Agent%20Builder&descSize=20&descAlignY=58&descColor=00C2A8&animation=fadeIn" width="100%" alt="Shamraj Deb Nath" />
 </p>
 
 <p align="center">
@@ -58,7 +58,7 @@ WHERE  name = 'Shamraj Deb Nath';
   <img src="https://img.shields.io/badge/Hadoop-0d1117?style=for-the-badge&logo=apachehadoop&logoColor=00C2A8" alt="Hadoop" />
   <img src="https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=00C2A8" alt="n8n" />
   <img src="https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=claude&logoColor=00C2A8" alt="Claude" />
-  <img src="https://img.shields.io/badge/RAG_·_MCP-0d1117?style=for-the-badge" alt="RAG and MCP" />
+  <img src="https://img.shields.io/badge/RAG_%C2%B7_MCP-0d1117?style=for-the-badge" alt="RAG and MCP" />
 </p>
 
 <br/>
@@ -75,22 +75,24 @@ WHERE  name = 'Shamraj Deb Nath';
 
 ## `04` › ORCHESTRATE: my roadmap
 
-```mermaid
-flowchart LR
-    A["✅ Linux · Git<br/>Python ETL"] --> B["🔄 CSV Cleaning<br/>CLI"]
-    B --> C["⏳ API & Web<br/>Ingestion"]
-    C --> D["⏳ PostgreSQL<br/>Data Model"]
-    D --> E["⏳ BigQuery<br/>Star Schema"]
-    E --> F["⏳ Airflow + dbt<br/>ELT Pipeline"]
-    F --> G["🤖 AI Agents<br/>n8n · RAG · MCP"]
-    style A fill:#00C2A8,stroke:#00C2A8,color:#0d1117
-    style B fill:#0d1117,stroke:#00C2A8,color:#ffffff
-    style C fill:#0d1117,stroke:#30363d,color:#c9d1d9
-    style D fill:#0d1117,stroke:#30363d,color:#c9d1d9
-    style E fill:#0d1117,stroke:#30363d,color:#c9d1d9
-    style F fill:#0d1117,stroke:#30363d,color:#c9d1d9
-    style G fill:#0d1117,stroke:#00C2A8,color:#00C2A8
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/%E2%9C%85_Linux_%C2%B7_Git_%C2%B7_Python_ETL-00C2A8?style=for-the-badge" alt="Done: Linux, Git, Python ETL" />
+  <b>➜</b>
+  <img src="https://img.shields.io/badge/%F0%9F%94%84_CSV_Cleaning_CLI-0f3d38?style=for-the-badge" alt="In progress: CSV Cleaning CLI" />
+  <b>➜</b>
+  <img src="https://img.shields.io/badge/API_%26_Web_Ingestion-0d1117?style=for-the-badge" alt="Next: API and web ingestion" />
+  <b>➜</b>
+  <img src="https://img.shields.io/badge/PostgreSQL_Data_Model-0d1117?style=for-the-badge" alt="Next: PostgreSQL data model" />
+</p>
+<p align="center">
+  <b>➜</b>
+  <img src="https://img.shields.io/badge/BigQuery_Star_Schema-0d1117?style=for-the-badge" alt="Next: BigQuery star schema" />
+  <b>➜</b>
+  <img src="https://img.shields.io/badge/Airflow_%2B_dbt_ELT-0d1117?style=for-the-badge" alt="Next: Airflow and dbt ELT" />
+  <b>➜</b>
+  <img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Agents_%C2%B7_n8n_%C2%B7_RAG_%C2%B7_MCP-00C2A8?style=for-the-badge" alt="Goal: AI agents" />
+</p>
+<p align="center"><sub>✅ done &nbsp;·&nbsp; 🔄 in progress &nbsp;·&nbsp; next up in dark</sub></p>
 
 <br/>
 
@@ -106,5 +108,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00C2A8,100:0d1117&height=120&section=footer&text=pipeline%20status%3A%20running%20%E2%96%B6&fontSize=20&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2A8,40:0f3d38,100:0d1117&height=130&section=footer&text=pipeline%20status%3A%20running&fontSize=18&fontColor=ffffff&fontAlignY=72" width="100%" alt="Footer" />
 </p>
