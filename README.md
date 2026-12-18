@@ -1,143 +1,132 @@
-<h1 align="center">Hi, I'm Shamraj Deb Nath 👋</h1>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi%2C%20I'm%20Shamraj%20%F0%9F%91%8B&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%C2%B7%20AI%20Agent%20Builder&descAlignY=58&descSize=18" style="width: 100%" alt="Greeting banner" />
+</div>
 
-<p align="center">
-  <a href="https://github.com/Shamraj-Deb-Nath">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Engineer+%F0%9F%97%84%EF%B8%8F;Building+AI+Agents+with+n8n+%2B+Claude+%F0%9F%A4%96;Python+%C2%B7+SQL+%C2%B7+ETL+%C2%B7+Airflow+%C2%B7+dbt;Learning+in+public+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:shamrajdebpuc1180@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Chattogram,_Bangladesh-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://komarev.com/ghpvc/?username=Shamraj-Deb-Nath&style=for-the-badge&color=blue&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+### <div align="center">I'm Shamraj, an aspiring Data Engineer 🗄️ and AI Agent builder 🤖 from Chattogram, Bangladesh 🇧🇩</div>
 
----
 
-### 🧭 About me
+- 🔭 I'm currently working on my [Data Engineering Journey](https://github.com/Shamraj-Deb-Nath/data-engineering-journey): one repo per project, from CSV cleaning to Airflow + dbt pipelines
 
-```python
-class ShamrajDebNath:
-    education   = "BSc in CSE, Premier University, Chattogram (2026)"
-    location    = "Chattogram, Bangladesh 🇧🇩"
-    target_role = ["Data Engineer", "AI Agent / Automation Engineer"]
-    background  = ["ML research", "DNA sequence classification", "InceptionV3 image classification"]
-    currently   = ["Ostad Data Engineering Bootcamp", "AI Automation & Agents (n8n)"]
-    motto       = "Learning in public, one project at a time"
-```
+- 🌱 I'm currently learning in the Ostad **Data Engineering Bootcamp** and **AI Automation & Agents** (n8n) courses
 
----
+- 🧪 Background in ML research: DNA sequence classification (86.78%) and InceptionV3 image classification (99.1%)
 
-### 🚀 What I'm building now
+- 💼 ML R&D Intern at StamaSoft · BSc in CSE, Premier University, Chattogram
 
-| Track | Focus | Where to see it |
+- ❓ Ask me about Python ETL, SQL, data pipelines and no-code AI automation
+
+- ⚡ Fun fact: I learn in public, one project at a time
+
+<br/>
+
+
+## My Skill Set
+<table><tr><td valign="top" width="33%">
+
+### Data Engineering
+<div align="center">
+<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" height="50" /></a>
+<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="50" /></a>
+<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" height="50" /></a>
+<a href="https://pandas.pydata.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" height="50" /></a>
+<a href="https://cloud.google.com/bigquery" target="_blank"><img style="margin: 10px" src="https://cdn.simpleicons.org/googlebigquery/669DF6" alt="BigQuery" height="50" /></a>
+<a href="https://airflow.apache.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" alt="Apache Airflow" height="50" /></a>
+<a href="https://hadoop.apache.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hadoop/hadoop-original.svg" alt="Hadoop" height="50" /></a>
+<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" height="50" /></a>
+</div>
+
+</td><td valign="top" width="33%">
+
+### AI & Automation
+<div align="center">
+<a href="https://n8n.io/" target="_blank"><img style="margin: 10px" src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" height="50" /></a>
+<a href="https://www.anthropic.com/claude" target="_blank"><img style="margin: 10px" src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" height="50" /></a>
+<a href="https://www.langchain.com/" target="_blank"><img style="margin: 10px" src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="LangChain" height="50" /></a>
+<a href="https://scikit-learn.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" height="50" /></a>
+<a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" height="50" /></a>
+<a href="https://numpy.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" height="50" /></a>
+<a href="https://jupyter.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="50" /></a>
+</div>
+
+</td><td valign="top" width="33%">
+
+### Tools & DevOps
+<div align="center">
+<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" height="50" /></a>
+<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" height="50" /></a>
+<a href="https://git-scm.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="50" /></a>
+<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" height="50" /></a>
+<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="50" /></a>
+<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" height="50" /></a>
+<a href="https://code.visualstudio.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" height="50" /></a>
+</div>
+
+</td></tr></table>
+
+<div align="center">
+<img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square" alt="dbt" />
+<img src="https://img.shields.io/badge/ETL%20%2F%20ELT-2C5364?style=flat-square" alt="ETL/ELT" />
+<img src="https://img.shields.io/badge/Star%20Schema-203A43?style=flat-square" alt="Star schema" />
+<img src="https://img.shields.io/badge/RAG-6A1B9A?style=flat-square" alt="RAG" />
+<img src="https://img.shields.io/badge/MCP-111111?style=flat-square" alt="MCP" />
+</div>
+
+<br/>
+
+
+## Featured Projects
+<div align="center">
+
+| Project | Stack | Highlight |
 |---|---|---|
-| 🗄️ **Data Engineering** | Python ETL, SQL, PostgreSQL, BigQuery, Airflow, dbt | [data-engineering-journey](https://github.com/Shamraj-Deb-Nath/data-engineering-journey) + one repo per project |
-| 🤖 **AI Agents & Automation** | n8n workflows, RAG, MCP, Claude, multi-agent systems | `ai-automation-projects` (coming soon) |
+| 🧬 [DNA Sequence Classification](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification) | Python, scikit-learn | 6,121 sequences, 7 gene families, 86.78% accuracy |
+| 🏥 [Medical Claims Analytics](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop) | Java, Hadoop, Pig | MapReduce / Pig jobs on claims data |
+| 🛠️ [Data Engineering Journey](https://github.com/Shamraj-Deb-Nath/data-engineering-journey) | Python, Bash | Weekly labs: Linux, Git, Python ETL |
+| 🔜 CSV Data Cleaning CLI | Python | Coming soon |
 
----
+</div>
 
-### 🧰 Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,gcp,linux,bash,git,github,docker&perline=9" alt="Core skills"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,java,c,vscode&perline=9" alt="ML and tools"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-6A1B9A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/MCP-111111?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-</p>
-
----
-
-### 📌 Featured projects
-
-<details open>
-<summary><b>🧬 DNA Sequence Classification</b> · Python, scikit-learn</summary>
 <br/>
 
-- Classifies **6,121 DNA sequences** into **7 gene families**
-- Compared Naive Bayes, Logistic Regression and Random Forest
-- Best accuracy: **86.78%**
 
-👉 [View repo](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)
-</details>
+## Connect with me
+<div align="center">
+<a href="https://github.com/Shamraj-Deb-Nath" target="_blank">
+<img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" style="margin-bottom: 5px;" />
+</a>
+<a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375" target="_blank">
+<img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" style="margin-bottom: 5px;" />
+</a>
+<a href="mailto:shamrajdebpuc1180@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Email" style="margin-bottom: 5px;" />
+</a>
+<img src="https://img.shields.io/badge/Chattogram,_Bangladesh-%232E7D32.svg?&style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" style="margin-bottom: 5px;" />
+</div>
 
-<details>
-<summary><b>🏥 Medical Claims Analytics (Hadoop)</b> · Java, Hadoop, Apache Pig</summary>
+
 <br/>
 
-- Analyzes medical claims data with MapReduce / Pig jobs across several analytical tasks
 
-👉 [View repo](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)
-</details>
+## Github Stats
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" height="165" align="center" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shamraj-Deb-Nath&layout=compact&hide_border=true&theme=tokyonight" height="165" align="center" alt="Top languages" />
+</div>
 
-<details>
-<summary><b>🛠️ Data Engineering Journey</b> · Python, Bash</summary>
 <br/>
 
-- Weekly labs: Linux log analysis, Git, Python ETL, CSV / JSON pipelines
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
+</div>
 
-👉 [View repo](https://github.com/Shamraj-Deb-Nath/data-engineering-journey)
-</details>
-
-<details>
-<summary><b>🔜 CSV Data Cleaning CLI</b> · coming soon</summary>
 <br/>
 
-- Command-line tool that validates and cleans messy CSV files
-</details>
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=Shamraj-Deb-Nath&style=flat-square&color=blue&label=Profile+views" align="center" alt="Profile views" />
+</div>
 
----
-
-### 💼 Experience
-
-<details>
-<summary><b>ML R&D Intern, StamaSoft</b> · Mar 2026 – Present</summary>
 <br/>
 
-- Image classification with InceptionV3; reached **99.1%** accuracy in a project experiment
-</details>
-
-<details>
-<summary><b>Research Intern, Authentic Four</b> · Remote · Sep – Nov 2026</summary>
-<br/>
-
-- Built the DNA Sequence Classification project above (6,121 sequences, 7 gene families, best accuracy 86.78%)
-</details>
-
----
-
-### 📚 Learning roadmap
-
-- [x] Linux, Git, Python for data (CSV / JSON, ETL classes)
-- [ ] Data ingestion from APIs and web scraping
-- [ ] PostgreSQL data modeling (normalized e-commerce DB)
-- [ ] BigQuery data warehouse (star schema)
-- [ ] Orchestration with Airflow + transformations with dbt
-- [ ] AI agents with n8n, RAG and MCP
-
----
-
-### 📊 GitHub activity
-
-
-
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
----
-
-<p align="center"><i>Building practical skills in data, engineering and intelligent systems, one project at a time.</i></p>
+----
+<div align="center"><i>Building practical skills in data, engineering and intelligent systems, one project at a time.</i></div>
