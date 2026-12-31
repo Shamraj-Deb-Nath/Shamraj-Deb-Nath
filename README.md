@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="./pipeline.svg" width="100%" alt="Shamraj Deb Nath: Data Engineer and AI Agent Builder, shown as an animated data pipeline" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" width="100%" alt="Shamraj Deb Nath, Data Engineer and AI Agent Builder from Chattogram, Bangladesh. ASCII portrait beside a terminal panel with role, focus, tech stack, projects and links.">
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shamraj-deb-nath-b46920375"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00C2A8" alt="LinkedIn" /></a>
