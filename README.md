@@ -65,11 +65,16 @@ WHERE  name = 'Shamraj Deb Nath';
 
 ## `03` › LOAD: what I've shipped
 
-<p align="center">
-  <a href="https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shamraj-Deb-Nath&repo=DNA-Sequence-Classification&bg_color=0d1117&title_color=00C2A8&icon_color=00C2A8&text_color=c9d1d9&border_color=00C2A8" alt="DNA Sequence Classification" /></a>
-  <a href="https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shamraj-Deb-Nath&repo=medical-claims-analytics-hadoop&bg_color=0d1117&title_color=00C2A8&icon_color=00C2A8&text_color=c9d1d9&border_color=00C2A8" alt="Medical Claims Analytics" /></a>
-  <a href="https://github.com/Shamraj-Deb-Nath/data-engineering-journey"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shamraj-Deb-Nath&repo=data-engineering-journey&bg_color=0d1117&title_color=00C2A8&icon_color=00C2A8&text_color=c9d1d9&border_color=00C2A8" alt="Data Engineering Journey" /></a>
-</p>
+<div align="center">
+
+| | Project | What it does | Stack |
+|:-:|---|---|---|
+| 🧬 | **[DNA Sequence Classification](https://github.com/Shamraj-Deb-Nath/DNA-Sequence-Classification)** | Classifies 6,121 DNA sequences into 7 gene families. Best accuracy **86.78%** | `Python` `scikit-learn` |
+| 🏥 | **[Medical Claims Analytics](https://github.com/Shamraj-Deb-Nath/medical-claims-analytics-hadoop)** | 3 MapReduce jobs (payments by gender, inpatient claims by state, disease counts) and 5 Pig analyses on medical claims | `Java` `Hadoop` `Pig` |
+| 🛠️ | **[Data Engineering Journey](https://github.com/Shamraj-Deb-Nath/data-engineering-journey)** | Weekly labs: Linux log analysis, Git, Python ETL, CSV / JSON pipelines | `Python` `Bash` |
+| 🔜 | **CSV Data Cleaning CLI** | Command-line tool that validates and cleans messy CSV files | `Python` |
+
+</div>
 
 <br/>
 
@@ -99,8 +104,7 @@ WHERE  name = 'Shamraj Deb Nath';
 ## `05` › MONITOR: activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Shamraj-Deb-Nath&show_icons=true&count_private=true&bg_color=0d1117&title_color=00C2A8&icon_color=00C2A8&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&background=0d1117&border=30363d&ring=00C2A8&fire=00C2A8&currStreakLabel=00C2A8&stroke=30363d&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Shamraj-Deb-Nath&background=0d1117&border=30363d&ring=00C2A8&fire=00C2A8&currStreakLabel=00C2A8&stroke=30363d&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
 </p>
 
 <p align="center">
